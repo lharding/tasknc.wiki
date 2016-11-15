@@ -3,7 +3,7 @@
 * **/** - search
 * **a** - add
 * **c** - complete
-* ~~**d** - delete~~ delete appears to not work
+* **d** - delete
 * **e** - edit
 * **f** - filter
 * **g** - scroll_home
